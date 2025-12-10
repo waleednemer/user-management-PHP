@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "name": "waleed nemer",
+        "email": "waleednemer6@gmail.com",
+        "phone": "0531234147",
+        "role": "admin",
+        "created_at": "2025-12-10 20:53:57",
+        "updated_at": "2025-12-10 20:53:57"
+    },
+    {
+        "id": 3,
+        "name": "Alwaleed",
+        "email": "waleed@gmail.com",
+        "phone": "0587654321",
+        "role": "editor",
+        "created_at": "2025-12-10 21:02:28",
+        "updated_at": "2025-12-10 21:02:28"
+    },
+    {
+        "id": 4,
+        "name": "nemermozamel",
+        "email": "mozamelnemer2026@gmail.com",
+        "phone": "0512348765",
+        "role": "user",
+        "created_at": "2025-12-10 22:20:16",
+        "updated_at": "2025-12-10 22:20:16"
+    }
+]
